@@ -1,4 +1,4 @@
-fragment = input("Введіть фрагмент тексту для пошуку: ").lower()
+fragment = input("Введіть фрагмент тексту: ").lower()
 found = 0
 
 with open("text.txt", "r", encoding="utf-8") as file:
